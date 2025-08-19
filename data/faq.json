@@ -1,0 +1,358 @@
+[
+  {
+    "pergunta": "Vocês abrem domingo?",
+    "resposta": "Sim, abrimos aos domingos das 11h às 22h."
+  },
+  {
+    "pergunta": "Abrem no domingo?",
+    "resposta": "Sim, abrimos aos domingos das 11h às 22h."
+  },
+  {
+    "pergunta": "Funcionam domingo?",
+    "resposta": "Sim, abrimos aos domingos das 11h às 22h."
+  },
+  {
+    "pergunta": "Qual o horário de funcionamento?",
+    "resposta": "Funcionamos todos os dias das 11h às 23h, exceto domingo que fechamos às 22h."
+  },
+  {
+    "pergunta": "Que horas abrem?",
+    "resposta": "Abrimos às 11h todos os dias."
+  },
+  {
+    "pergunta": "Que horas fecham?",
+    "resposta": "Fechamos às 23h de segunda a sábado, e às 22h aos domingos."
+  },
+  {
+    "pergunta": "Horário de funcionamento",
+    "resposta": "Funcionamos todos os dias das 11h às 23h, exceto domingo que fechamos às 22h."
+  },
+  {
+    "pergunta": "Qual o cardápio de hoje?",
+    "resposta": "Nosso cardápio completo está em: www.restaurante.com/cardapio. Também posso te informar os pratos do dia!"
+  },
+  {
+    "pergunta": "Tem cardápio?",
+    "resposta": "Sim! Nosso cardápio completo está em: www.restaurante.com/cardapio"
+  },
+  {
+    "pergunta": "O que vocês servem?",
+    "resposta": "Servimos marmitas caseiras com diversos pratos: carnes, frangos, peixes, saladas, arroz, feijão e acompanhamentos variados."
+  },
+  {
+    "pergunta": "Qual o prato do dia?",
+    "resposta": "Os pratos variam diariamente. Hoje temos: frango assado, carne de panela, peixe grelhado e opções vegetarianas."
+  },
+  {
+    "pergunta": "Onde fica o restaurante?",
+    "resposta": "Estamos na Rua das Flores, 123 - Centro."
+  },
+  {
+    "pergunta": "Qual o endereço?",
+    "resposta": "Rua das Flores, 123 - Centro."
+  },
+  {
+    "pergunta": "Endereço da marmitaria",
+    "resposta": "Rua das Flores, 123 - Centro."
+  },
+  {
+    "pergunta": "Como chegar aí?",
+    "resposta": "Estamos na Rua das Flores, 123 - Centro. Próximo ao banco Bradesco."
+  },
+  {
+    "pergunta": "Vocês entregam na zona norte?",
+    "resposta": "Sim, entregamos na zona norte com taxa de R$ 5,00."
+  },
+  {
+    "pergunta": "Fazem delivery na zona norte?",
+    "resposta": "Sim, entregamos na zona norte com taxa de R$ 5,00."
+  },
+  {
+    "pergunta": "Entregam na zona sul?",
+    "resposta": "Sim, entregamos na zona sul com taxa de R$ 6,00."
+  },
+  {
+    "pergunta": "Entregam no centro?",
+    "resposta": "Sim, entregamos no centro com taxa de R$ 3,00."
+  },
+  {
+    "pergunta": "Qual o valor da entrega?",
+    "resposta": "Taxa de entrega: Centro R$ 3,00, Zona Norte R$ 5,00, Zona Sul R$ 6,00."
+  },
+  {
+    "pergunta": "Taxa de entrega",
+    "resposta": "Taxa de entrega: Centro R$ 3,00, Zona Norte R$ 5,00, Zona Sul R$ 6,00."
+  },
+  {
+    "pergunta": "Fazem delivery?",
+    "resposta": "Sim, fazemos delivery! Taxa de entrega: Centro R$ 3,00, Zona Norte R$ 5,00, Zona Sul R$ 6,00."
+  },
+  {
+    "pergunta": "Quanto tempo demora a entrega?",
+    "resposta": "A entrega demora entre 30 a 50 minutos, dependendo da localização."
+  },
+  {
+    "pergunta": "Aceitam Pix?",
+    "resposta": "Sim, aceitamos Pix, cartão de débito, crédito e dinheiro."
+  },
+  {
+    "pergunta": "Formas de pagamento",
+    "resposta": "Aceitamos Pix, cartão de débito, crédito e dinheiro."
+  },
+  {
+    "pergunta": "Posso pagar no cartão?",
+    "resposta": "Sim, aceitamos cartão de débito e crédito."
+  },
+  {
+    "pergunta": "Aceitam cartão?",
+    "resposta": "Sim, aceitamos cartão de débito e crédito."
+  },
+  {
+    "pergunta": "Qual o valor das marmitas?",
+    "resposta": "Marmitas pequenas R$ 12,00, médias R$ 15,00 e grandes R$ 18,00."
+  },
+  {
+    "pergunta": "Preço das marmitas",
+    "resposta": "Marmitas pequenas R$ 12,00, médias R$ 15,00 e grandes R$ 18,00."
+  },
+  {
+    "pergunta": "Quanto custa uma marmita?",
+    "resposta": "Marmitas pequenas R$ 12,00, médias R$ 15,00 e grandes R$ 18,00."
+  },
+  {
+    "pergunta": "Tem marmita grande?",
+    "resposta": "Sim! Temos marmitas pequenas (R$ 12,00), médias (R$ 15,00) e grandes (R$ 18,00)."
+  },
+  {
+    "pergunta": "Tamanhos de marmita",
+    "resposta": "Oferecemos 3 tamanhos: pequena (R$ 12,00), média (R$ 15,00) e grande (R$ 18,00)."
+  },
+  {
+    "pergunta": "Tem opção vegetariana?",
+    "resposta": "Sim, temos diversas opções vegetarianas: legumes refogados, saladas, arroz integral e proteínas vegetais."
+  },
+  {
+    "pergunta": "Comida vegetariana",
+    "resposta": "Sim, oferecemos opções vegetarianas variadas todos os dias."
+  },
+  {
+    "pergunta": "Tem comida vegana?",
+    "resposta": "Temos algumas opções veganas. Consulte conosco diariamente as opções disponíveis."
+  },
+  {
+    "pergunta": "Fazem marmita diet?",
+    "resposta": "Sim, preparamos marmitas diet com menos sal, sem fritura e mais verduras. Consulte as opções do dia."
+  },
+  {
+    "pergunta": "Tem comida fitness?",
+    "resposta": "Sim, temos opções fitness: grelhados, saladas, legumes no vapor e proteínas magras."
+  },
+  {
+    "pergunta": "Posso escolher o que vai na marmita?",
+    "resposta": "Sim! Você pode escolher os acompanhamentos e proteínas disponíveis do dia."
+  },
+  {
+    "pergunta": "Dá para personalizar a marmita?",
+    "resposta": "Sim, você pode personalizar sua marmita escolhendo entre os pratos disponíveis do dia."
+  },
+  {
+    "pergunta": "Tem arroz e feijão sempre?",
+    "resposta": "Sim, arroz e feijão estão sempre disponíveis em nosso buffet."
+  },
+  {
+    "pergunta": "Qual o telefone para pedidos?",
+    "resposta": "Nosso telefone para pedidos é (11) 99999-9999. Também atendemos pelo WhatsApp!"
+  },
+  {
+    "pergunta": "WhatsApp para pedidos",
+    "resposta": "Nosso WhatsApp é (11) 99999-9999. Estamos prontos para atender seu pedido!"
+  },
+  {
+    "pergunta": "Como fazer pedido?",
+    "resposta": "Você pode fazer pedidos pelo telefone/WhatsApp (11) 99999-9999 ou vir direto ao nosso restaurante."
+  },
+  {
+    "pergunta": "Fazem entrega hoje?",
+    "resposta": "Sim, fazemos entregas todos os dias no nosso horário de funcionamento."
+  },
+  {
+    "pergunta": "Até que horas entregam?",
+    "resposta": "Entregamos até 1 hora antes do fechamento: 22h de segunda a sábado, e 21h aos domingos."
+  },
+  {
+    "pergunta": "Tem promoção hoje?",
+    "resposta": "Temos promoções especiais durante a semana. Consulte nossas redes sociais para ofertas atuais!"
+  },
+  {
+    "pergunta": "Fazem desconto?",
+    "resposta": "Oferecemos desconto de 10% para pedidos acima de R$ 50,00."
+  },
+  {
+    "pergunta": "Tem desconto para quantidade?",
+    "resposta": "Sim, oferecemos 10% de desconto para pedidos acima de R$ 50,00."
+  },
+  {
+    "pergunta": "Vocês têm sobremesa?",
+    "resposta": "Sim, temos pudim, brigadeirão, mousse de maracujá e frutas da estação."
+  },
+  {
+    "pergunta": "Que sobremesas vocês têm?",
+    "resposta": "Oferecemos pudim (R$ 5,00), brigadeirão (R$ 4,00), mousse de maracujá (R$ 4,50) e frutas da estação."
+  },
+  {
+    "pergunta": "Tem bebida?",
+    "resposta": "Sim, temos refrigerantes, sucos naturais, água e água de coco."
+  },
+  {
+    "pergunta": "Vendem refrigerante?",
+    "resposta": "Sim, temos refrigerantes variados, sucos naturais e outras bebidas."
+  },
+  {
+    "pergunta": "Tem suco natural?",
+    "resposta": "Sim, fazemos sucos naturais diariamente: laranja, acerola, maracujá e outras frutas da estação."
+  },
+  {
+    "pergunta": "Está aberto agora?",
+    "resposta": "Funcionamos das 11h às 23h (segunda a sábado) e das 11h às 22h (domingo). Consulte o horário atual!"
+  },
+  {
+    "pergunta": "Vocês estão funcionando?",
+    "resposta": "Sim, estamos funcionando normalmente no nosso horário: 11h às 23h (seg-sab) e 11h às 22h (dom)."
+  },
+  {
+    "pergunta": "Tem estacionamento?",
+    "resposta": "Temos convênio com estacionamento na rua ao lado, com desconto para nossos clientes."
+  },
+  {
+    "pergunta": "Onde posso estacionar?",
+    "resposta": "Há estacionamento conveniado na rua ao lado com desconto para clientes, ou vagas na rua."
+  },
+  {
+    "pergunta": "Aceitam vale refeição?",
+    "resposta": "Sim, aceitamos os principais cartões de vale refeição e alimentação."
+  },
+  {
+    "pergunta": "Vale alimentação",
+    "resposta": "Sim, aceitamos vale alimentação e vale refeição das principais bandeiras."
+  },
+  {
+    "pergunta": "Podem esquentar a marmita?",
+    "resposta": "Sim, aquecemos sua marmita se você quiser comer aqui no restaurante."
+  },
+  {
+    "pergunta": "Tem micro-ondas?",
+    "resposta": "Sim, aquecemos sua marmita gratuitamente se você desejar."
+  },
+  {
+    "pergunta": "Posso comer no local?",
+    "resposta": "Sim, temos mesas disponíveis para você comer no local."
+  },
+  {
+    "pergunta": "Têm mesa para comer?",
+    "resposta": "Sim, temos ambiente com mesas para você fazer sua refeição aqui."
+  },
+  {
+    "pergunta": "Quantas pessoas cabem no restaurante?",
+    "resposta": "Nosso restaurante comporta até 30 pessoas sentadas confortavelmente."
+  },
+  {
+    "pergunta": "Fazem festa?",
+    "resposta": "Fazemos encomendas especiais para eventos. Entre em contato para orçamentos!"
+  },
+  {
+    "pergunta": "Encomenda para evento",
+    "resposta": "Sim, atendemos eventos e encomendas especiais. Consulte nossos pacotes!"
+  },
+  {
+    "pergunta": "Tem wi-fi?",
+    "resposta": "Sim, oferecemos wi-fi gratuito para nossos clientes."
+  },
+  {
+    "pergunta": "WiFi liberado?",
+    "resposta": "Sim, temos wi-fi gratuito. Peça a senha no balcão."
+  },
+  {
+    "pergunta": "Vocês são uma franquia?",
+    "resposta": "Não, somos um restaurante familiar, com receitas tradicionais da família."
+  },
+  {
+    "pergunta": "Quem é o dono?",
+    "resposta": "A Celia Marmitaria é um negócio familiar, comandado pela própria Célia com muito carinho."
+  },
+  {
+    "pergunta": "Há quanto tempo vocês existem?",
+    "resposta": "Estamos há mais de 10 anos servindo comida caseira com qualidade e carinho."
+  },
+  {
+    "pergunta": "A comida é caseira?",
+    "resposta": "Sim, toda nossa comida é preparada de forma caseira, com ingredientes frescos e receitas tradicionais."
+  },
+  {
+    "pergunta": "Ingredientes são frescos?",
+    "resposta": "Sim, utilizamos apenas ingredientes frescos, selecionados diariamente."
+  },
+  {
+    "pergunta": "Como posso reclamar?",
+    "resposta": "Pode falar diretamente conosco pelo telefone (11) 99999-9999 ou pessoalmente. Sua opinião é muito importante!"
+  },
+  {
+    "pergunta": "Tem livro de reclamações?",
+    "resposta": "Sim, temos livro de reclamações, mas preferimos conversar diretamente para resolver rapidamente."
+  },
+  {
+    "pergunta": "Posso dar sugestão?",
+    "resposta": "Claro! Adoramos receber sugestões. Fale conosco pelo WhatsApp (11) 99999-9999."
+  },
+  {
+    "pergunta": "Têm redes sociais?",
+    "resposta": "Sim! Nos siga no Instagram @celiamarmitaria e no Facebook Celia Marmitaria."
+  },
+  {
+    "pergunta": "Instagram da marmitaria",
+    "resposta": "Nosso Instagram é @celiamarmitaria. Lá postamos o cardápio diário e novidades!"
+  },
+  {
+    "pergunta": "Facebook de vocês",
+    "resposta": "Estamos no Facebook como 'Celia Marmitaria'. Curta nossa página!"
+  },
+  {
+    "pergunta": "Vocês contratam?",
+    "resposta": "Eventualmente abrimos vagas. Deixe seu currículo conosco ou nos siga nas redes sociais."
+  },
+  {
+    "pergunta": "Está contratando?",
+    "resposta": "No momento não temos vagas, mas pode deixar seu currículo para futuras oportunidades."
+  },
+  {
+    "pergunta": "Trabalham com cartão fidelidade?",
+    "resposta": "Estamos desenvolvendo um programa de fidelidade. Em breve teremos novidades!"
+  },
+  {
+    "pergunta": "Tem programa de pontos?",
+    "resposta": "Estamos criando um programa de fidelidade. Acompanhe nossas redes sociais!"
+  },
+  {
+    "pergunta": "Fazem quentinha?",
+    "resposta": "Sim, nossas marmitas são servidas quentinhas! Também reaquecemos se necessário."
+  },
+  {
+    "pergunta": "A comida vem quente?",
+    "resposta": "Sim, todas as marmitas saem quentinhas da nossa cozinha!"
+  },
+  {
+    "pergunta": "Cancelar pedido",
+    "resposta": "Pedidos podem ser cancelados até 15 minutos após a confirmação. Entre em contato conosco."
+  },
+  {
+    "pergunta": "Posso cancelar o pedido?",
+    "resposta": "Sim, você pode cancelar até 15 minutos após a confirmação pelo telefone (11) 99999-9999."
+  },
+  {
+    "pergunta": "Alterar pedido",
+    "resposta": "Alterações podem ser feitas até 15 minutos após a confirmação, dependendo da disponibilidade."
+  },
+  {
+    "pergunta": "Dá para mudar o pedido?",
+    "resposta": "Sim, alterações são possíveis até 15 minutos após confirmação. Ligue para (11) 99999-9999."
+  }
+]

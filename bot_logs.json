@@ -1,0 +1,106 @@
+[
+  {
+    "timestamp": "2025-08-19T13:02:33.032837",
+    "pergunta": "ola",
+    "resposta": "Desculpe, não entendi bem. Pode reformular? Ou me pergunte sobre: horários, entregas, cardápio ou pr...",
+    "confianca": 0.4494986832141876,
+    "tipo": "fallback",
+    "categoria": "default"
+  },
+  {
+    "timestamp": "2025-08-19T13:02:46.557974",
+    "pergunta": "qual é o cardapio de hoje ",
+    "resposta": "Nosso cardápio completo está em: www.restaurante.com/cardapio. Também posso te informar os pratos do...",
+    "confianca": 0.9700595736503601,
+    "tipo": "match_direto",
+    "categoria": null
+  },
+  {
+    "timestamp": "2025-08-19T13:02:54.990996",
+    "pergunta": "endereço ? ",
+    "resposta": "Rua das Flores, 123 - Centro.",
+    "confianca": 0.7045896649360657,
+    "tipo": "match_direto",
+    "categoria": null
+  },
+  {
+    "timestamp": "2025-08-19T13:03:21.201609",
+    "pergunta": "tem arroz ? ",
+    "resposta": "Sim, arroz e feijão estão sempre disponíveis em nosso buffet.",
+    "confianca": 0.6337343454360962,
+    "tipo": "match_direto",
+    "categoria": null
+  },
+  {
+    "timestamp": "2025-08-19T13:21:00.013332",
+    "pergunta": "Oi!",
+    "resposta": "Bem-vindo à Celia Marmitaria! Estou aqui para ajudar com o que precisar!",
+    "confianca": 1.0,
+    "tipo": "saudacao",
+    "categoria": "geral"
+  },
+  {
+    "timestamp": "2025-08-19T13:21:00.032333",
+    "pergunta": "Quero fazer um pedido",
+    "resposta": "Você pode fazer pedidos pelo telefone/WhatsApp (11) 99999-9999 ou vir direto ao nosso restaurante.",
+    "confianca": 0.871303379535675,
+    "tipo": "match_direto",
+    "categoria": "geral"
+  },
+  {
+    "timestamp": "2025-08-19T13:21:00.047335",
+    "pergunta": "Marmita média",
+    "resposta": "Temos marmitas variadas com pratos caseiros. Quer saber sobre algum prato específico?",
+    "confianca": 0.5623669624328613,
+    "tipo": "fallback",
+    "categoria": "cardapio"
+  },
+  {
+    "timestamp": "2025-08-19T13:21:00.061334",
+    "pergunta": "Frango assado com arroz",
+    "resposta": "Desculpe, não entendi bem. Pode reformular? Ou me pergunte sobre: horários, entregas, cardápio ou pr...",
+    "confianca": 0.560241162776947,
+    "tipo": "fallback",
+    "categoria": "default"
+  },
+  {
+    "timestamp": "2025-08-19T13:21:00.076337",
+    "pergunta": "Pronto",
+    "resposta": "Desculpe, não entendi bem. Pode reformular? Ou me pergunte sobre: horários, entregas, cardápio ou pr...",
+    "confianca": 0.3346192240715027,
+    "tipo": "fallback",
+    "categoria": "default"
+  },
+  {
+    "timestamp": "2025-08-19T13:23:31.669428",
+    "pergunta": "voces entregam ? ",
+    "resposta": "Fazemos entregas! Taxa: Centro R$3, Zona Norte R$5, Zona Sul R$6. Em que posso ajudar?",
+    "confianca": 0.5657737255096436,
+    "tipo": "fallback",
+    "categoria": "entrega"
+  },
+  {
+    "timestamp": "2025-08-19T13:23:57.052128",
+    "pergunta": "cancelar pedido ",
+    "resposta": "Pedidos podem ser cancelados até 15 minutos após a confirmação. Entre em contato conosco.",
+    "confianca": 1.0000001192092896,
+    "tipo": "match_direto",
+    "categoria": null
+  },
+  {
+    "timestamp": "2025-08-19T13:24:05.844524",
+    "pergunta": "alterar pedidi ",
+    "resposta": "Alterações podem ser feitas até 15 minutos após a confirmação, dependendo da disponibilidade.",
+    "confianca": 0.9335334897041321,
+    "tipo": "match_direto",
+    "categoria": null
+  },
+  {
+    "timestamp": "2025-08-19T13:24:19.212180",
+    "pergunta": "posso dar uma sugestao ? ",
+    "resposta": "Claro! Adoramos receber sugestões. Fale conosco pelo WhatsApp (11) 99999-9999.",
+    "confianca": 0.9368594884872437,
+    "tipo": "match_direto",
+    "categoria": null
+  }
+]

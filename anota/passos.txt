@@ -1,0 +1,5 @@
+1 - Colocar para que o bot aprendar mais ( gemini responde e ele salvar com aprendizado)
+
+2 - Colocar categorias 
+
+3 - Ver resposta pelo whastapp do navegador( quem sabe pegar um codigo pronto pelo youtube)
